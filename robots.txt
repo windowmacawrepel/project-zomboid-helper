@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://windowmacawrepel.github.io/project-zomboid-helper/sitemap.xml

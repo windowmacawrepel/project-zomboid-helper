@@ -1,0 +1,11 @@
+# The archive is committed on purpose: it is the release file users download,
+# and git dedupes the identical blob, so republishing costs no extra traffic.
+files/*.rar
+files/*.7z
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.log
